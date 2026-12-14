@@ -43,7 +43,6 @@ public class CronoBootTest  {
 
     @BeforeEach
     protected void setUpEach() {
-
         this.listClazzService = null;
     }
 
